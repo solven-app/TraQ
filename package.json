@@ -1,0 +1,37 @@
+{
+  "name": "taskapp",
+  "version": "1.0.0",
+  "description": "A modern web application for tracking personal productivity with tasks, time logging, and analytics.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch server/index.ts & cd client && npm run dev",
+    "start": "node --loader tsx server/index.ts",
+    "client": "cd client && npm run dev",
+    "server": "tsx watch server/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/uuid": "^10.0.0",
+    "argon2": "^0.44.0",
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^12.8.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "grammy": "^1.41.1",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

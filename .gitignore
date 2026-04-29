@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep .env.example as reference)
+.env
+.env.local
+.env.*.local
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+server/data.db
+server/test.db
+server/database.sqlite
+
+# Build output
+dist/
+dist-ssr/
+build/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary fix/patch/test scripts (development artifacts)
+fix-*.js
+patch-*.js
+scratch.js
+convert-to-modal.js
+update-input.js
+update-minutes.js
+test-*.js
+test_*.js
+out.json
+mvp.txt
+
+# Vite
+client/.vite/
+
+# Claude/AI tool config
+.claude/
+
+# React components scratch
+react-components/
+src/client/
