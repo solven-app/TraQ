@@ -9,7 +9,7 @@
     "build": "npm run build --prefix client",
     "client": "npm run dev --prefix client",
     "server": "tsx watch server/index.ts",
-    "postinstall": "npm install --prefix client && npm install --prefix traq-ai-skill"
+    "postinstall": "npm install --prefix client"
   },
   "keywords": [],
   "author": "",
