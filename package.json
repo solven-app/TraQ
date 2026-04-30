@@ -4,10 +4,12 @@
   "description": "A modern web application for tracking personal productivity with tasks, time logging, and analytics.",
   "main": "index.js",
   "scripts": {
-    "dev": "tsx watch server/index.ts & cd client && npm run dev",
-    "start": "node --loader tsx server/index.ts",
-    "client": "cd client && npm run dev",
-    "server": "tsx watch server/index.ts"
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "npm run build --prefix client",
+    "client": "npm run dev --prefix client",
+    "server": "tsx watch server/index.ts",
+    "postinstall": "npm install --prefix client && npm install --prefix traq-ai-skill"
   },
   "keywords": [],
   "author": "",
@@ -31,6 +33,7 @@
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^25.5.0",
+    "concurrently": "^9.2.1",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   }
